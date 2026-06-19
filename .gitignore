@@ -1,0 +1,34 @@
+# dependencies
+node_modules/
+frontend/node_modules/
+
+# next.js
+frontend/.next/
+frontend/out/
+
+# env / secrets
+.env
+.env.local
+*.key
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.gltest_cache/
+
+# build / temp scripts
+frontend/_deploy.mjs
+frontend/_seed.mjs
+_deploy.out
+_seed.out
+_studionet.out
+_studionet.done
+_nm.done
+_runtest.ps1
+
+# os
+.DS_Store
+Thumbs.db
